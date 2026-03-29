@@ -33,8 +33,8 @@ I'm software engineer.
 https://zenn.dev/pirotyyy
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api?username=pirotyyy&count_private=true&show_icons=true" />
+  <img align="left" src="https://github-readme-stats.shion.dev/api?username=pirotyyy&count_private=true&show_icons=true" />
 </a>
 <a href="https://github.com/anuraghazra/github-readme-stats">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pirotyyy&layout=compact" />
+  <img align="left" src="https://github-readme-stats.shion.dev/api/top-langs/?username=pirotyyy&layout=compact" />
 </a>
